@@ -1,0 +1,6 @@
+{
+  "name": "نغمة — ستوديو صناعة الأغاني",
+  "description": "دليل تفاعلي وستوديو متكامل لصناعة الأغاني بالدارجة المغربية والعربية: كتابة الكلمات، بناء الإيقاع والماقامات، التصدير بصيغة WAV، وتسجيل الصوت.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
